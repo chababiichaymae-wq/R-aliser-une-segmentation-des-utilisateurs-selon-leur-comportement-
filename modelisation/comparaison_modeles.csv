@@ -1,0 +1,6 @@
+modele,clusters,bruit_%,taille_max_%,silhouette,davies_bouldin
+K-Means (k=4),4,0.0,44.2,0.387,0.88
+Hiérarchique Ward (k=4),4,0.0,36.8,0.343,1.01
+DBSCAN eps=0.36,5,12.3,44.3,0.091,1.467
+DBSCAN eps=0.53,5,8.0,90.7,0.493,0.702
+DBSCAN eps=0.86,3,2.8,91.5,0.587,0.709
